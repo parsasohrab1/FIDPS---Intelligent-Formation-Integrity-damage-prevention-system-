@@ -735,3 +735,8 @@ Step-by-step deployment instructions for development, staging, and production en
 ### **Appendix D: Performance Benchmarks**
 Detailed performance test results, scalability analysis, and capacity planning guidelines.
 
+
+
+## Articles
+
+See [docs/ARTICLE.md](docs/ARTICLE.md) for the article prepared from this product (in preparation) and [docs/TRL.md](docs/TRL.md) for its TRL 4 evidence.
